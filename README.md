@@ -23,12 +23,17 @@ The following three files were modified from the exisitng AMI recipe, and were a
 If you find our approach useful in your research, please consider citing:
 
 ```
-@article{raghav2024self,
-  title={Self-Tuning Spectral Clustering for Speaker Diarization},
+@INPROCEEDINGS{10890194,
   author={Raghav, Nikhil and Gupta, Avisek and Sahidullah, Md and Das, Swagatam},
-  journal={arXiv preprint arXiv:2410.00023},
-  year={2024}
-}
+  booktitle={ICASSP 2025 - 2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)}, 
+  title={Self-Tuning Spectral Clustering for Speaker Diarization}, 
+  year={2025},
+  volume={},
+  number={},
+  pages={1-5},
+  keywords={Laplace equations;Costs;Clustering algorithms;Signal processing;Gaussian distribution;Acoustics;Computational efficiency;Sparse matrices;Speech processing;Tuning;speaker diarization;spectral clustering;matrix sparsification;eigengap;DIHARD-III},
+  doi={10.1109/ICASSP49660.2025.10890194}}
+
 ```
 ## License
 This project is licensed under the MIT License. The full terms of the MIT License can be found in the LICENSE.md file at the root of this project.
